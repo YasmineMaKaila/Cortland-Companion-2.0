@@ -1,30 +1,41 @@
-# The Cortland Companion (mockup)
+# The Cortland Companion
 
-A clickable mockup of the Cortland Companion: role-based dashboards, the Daily Report, Down to the Details, onboarding checklists, My Goals and One-on-ones, My Tool Box, and Our Culture.
+A role-based intranet home for Cortland associates. Everyone signs in with their Cortland account and sees the tabs, pages, checklists, tools and data for their role and community.
 
-Use **Preview as** in the top bar to switch between roles.
+This folder is the source. `build.py` assembles it into one self-contained HTML file, the same file published as the claude.ai artifact "The Cortland Companion" (claude.ai/artifact/BGMYHK2U6GhwVgdiVmvpQA).
 
-## What's in this folder
+## Quick start
 
-| Path | What it is |
+```
+python3 build.py              # light build: dist/cortland-companion.html (13.9 MB, under the 16 MB artifact limit)
+python3 build.py --full       # full build: dist/cortland-companion-full.html (29 MB, every PDF embedded, for hosting)
+python3 tests/test_roles.py   # click every role, tab and page; fails on any JavaScript error
+```
+
+Open either file in a browser. Use "Preview as" in the top bar to switch roles.
+
+Python 3 only. The test also needs Playwright: `pip install playwright && playwright install chromium`.
+
+## What's where
+
+| Folder | What it holds |
 |---|---|
-| `index.html` | The whole Companion in one page |
-| `assets/pdf/` | The PDFs the page opens: Down to the Details (`dtd-*`), onboarding guides (`onb-*`), and other guides (`gd-*`) |
-| `.nojekyll` | Tells GitHub Pages to serve the files as they are |
+| `src/index.html` | Page shell: head, top bar, "Preview as" menu, tabs, page list. `@@...@@` markers are filled at build time. |
+| `src/styles/` | CSS, one file per feature, joined in the order in `build.json`. |
+| `src/js/` | The app, one file per feature, joined in order into one script. Order matters. |
+| `src/js-tail/` | Two scripts that run after the app: the missing-PDF fallback (light build only) and the Cortex live-data and usage pilot. |
+| `data/` | JSON loaded by the app: onboarding guides, Down to the Details guide index, Hub library, unit map data, responsibilities data. |
+| `assets/img/` | Images (tool box icons, LHYL badges, guide art). `manifest.json` keeps their order. |
+| `assets/pdf/` | 20 PDFs. Only `gd-core.pdf` goes in the light build; the full build has all of them. |
+| `assets/embedded/` | Whole pages shown inside the Companion: the SAS, RS and ART playbooks, the Daily Report (MD Team Dashboard v22) and the Facilities Dashboard (TEST_1). |
+| `tests/` | `test_roles.py`, the all-roles click-through. |
+| `docs/` | Handoff, changelog and source notes. |
 
-## Put it on GitHub Pages
+## Working on it
 
-1. Create a new repository on GitHub and upload everything in this folder (keep the `assets` folder as is).
-2. In the repository, go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, pick `main` and `/ (root)`, then **Save**.
-4. After a minute or two, GitHub shows the link to the site at the top of the Pages settings.
+1. Edit the files in `src/`, `data/` or `assets/`.
+2. Run `python3 build.py`, open `dist/cortland-companion.html`, and check the change in the roles it touches.
+3. Run `python3 tests/test_roles.py`. It must finish with 0 errors.
+4. Commit.
 
-## Before you share
-
-- A site on GitHub Pages can be seen by anyone who has the link, and a public repository shows the files to anyone. This mockup includes internal Cortland guides and sample community data, so check with IT about where it should live. A private repository in Cortland's GitHub organization, or SharePoint, may be the better home.
-- Numbers, names in brackets, and schedules are sample data.
-- Progress and checkmarks are kept only while the page is open.
-
-## Run it on your computer
-
-Open `index.html` in a browser. PDFs open best when the folder is served, for example with `python3 -m http.server` from inside the folder, then visit `http://localhost:8000`.
+Read `CLAUDE.md` before changing code. It explains how pages are routed and the conventions every feature follows.

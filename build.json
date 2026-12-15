@@ -1,0 +1,252 @@
+{
+ "output": {
+  "light": "dist/cortland-companion.html",
+  "full": "dist/cortland-companion-full.html"
+ },
+ "css": [
+  "00-base.css",
+  "01-pod-and-team-card.css",
+  "02-sidebar-cards.css",
+  "03-daily-report-tab-wide.css",
+  "04-team-calendar.css",
+  "05-checklist.css",
+  "06-dashboard-at-a-glance-goal-race.css",
+  "07-team-calendar-month-view.css",
+  "08-down-to-the-details.css",
+  "09-my-journey.css",
+  "10-onboarding-checklist.css",
+  "11-the-code.css",
+  "12-my-goals.css",
+  "13-the-cortland-code-page.css",
+  "14-first-day-lock.css",
+  "15-team-calendar-dots-key-hover-card.css",
+  "16-funnel-tours-kingsley.css",
+  "17-guides-args.css",
+  "18-one-on-ones.css",
+  "19-core-walk.css",
+  "20-more-breathing-room-on-every-page.css",
+  "21-facilities.css",
+  "22-community-map.css",
+  "23-my-responsibilities.css",
+  "24-work-orders-tab.css",
+  "25-facilities-broken-out-dashboard.css",
+  "26-my-legacy-journey.css",
+  "27-units-work-orders-down-to-the.css",
+  "29-community-overview.css"
+ ],
+ "js": [
+  "00-images.js",
+  "01-roles.js",
+  "02-six-tabs-same-for-everyone.js",
+  "03-playbooks.js",
+  "04-pages-per-tab-per-role.js",
+  "05-content-data.js",
+  "06-dashboard-at-a-glance-goal-race.js",
+  "07-checklists-this-week-this-month-this.js",
+  "08-pod-and-team-card-who-you.js",
+  "09-senior-community-manager.js",
+  "10-sidebar-cards.js",
+  "11-daily-report-signed-in-through-the.js",
+  "12-team-calendar.js",
+  "13-team-checklists-each-team-sees-only.js",
+  "14-my-tool-box-each-team-s.js",
+  "15-pinned-for-you-team-checklists-and.js",
+  "16-down-to-the-details-checklist-content.js",
+  "17-down-to-the-details-who-does.js",
+  "18-my-journey-onboarding-checklists.js",
+  "19-my-goals-shaped-like-a-scheduled.js",
+  "20-first-day-lock-brand-new-associates.js",
+  "21-funnel-tours-on-the-team-calendar.js",
+  "22-kingsley-resident-surveys.js",
+  "23-guides-in-the-checklist-section.js",
+  "24-associate-resource-groups.js",
+  "25-one-on-ones.js",
+  "26-cortland-core-walk.js",
+  "27-managing-director.js",
+  "28-portfolio-tab-the-md-team-dashboard.js",
+  "29-regional-facilities-manager.js",
+  "30-helpers.js",
+  "31-page-renderers.js",
+  "32-hub-resource-library.js",
+  "33-facilities-rebuilt-old-helpers.js",
+  "34-community-map.js",
+  "35-my-responsibilities.js",
+  "36-work-orders.js",
+  "37-facilities-dashboard-embed.js",
+  "38-my-legacy-journey.js",
+  "39-page-routing-hooks.js",
+  "40-units-and-work-orders.js",
+  "41-down-to-the-details-page.js",
+  "42-my-calendar.js",
+  "42a-community-overview.js",
+  "42b-combined-pages.js",
+  "42c-team-development.js",
+  "42d-visits.js",
+  "42e-onboarding-calendar.js",
+  "42f-consolidate.js",
+  "43-render.js"
+ ],
+ "blocks": [
+  {
+   "id": "sas-playbook-data",
+   "type": "base64",
+   "src": "assets/embedded/sas-playbook.html"
+  },
+  {
+   "id": "rs-playbook-data",
+   "type": "base64",
+   "src": "assets/embedded/rs-playbook.html"
+  },
+  {
+   "id": "art-playbook-data",
+   "type": "base64",
+   "src": "assets/embedded/art-playbook.html"
+  },
+  {
+   "id": "dar-data",
+   "type": "base64",
+   "src": "assets/embedded/daily-report-md-v22.html"
+  },
+  {
+   "id": "dtd-guide-index",
+   "type": "json",
+   "src": "data/dtd-guide-index.json"
+  },
+  {
+   "id": "onb-guides",
+   "type": "json",
+   "src": "data/onb-guides.json"
+  },
+  {
+   "id": "hub-data",
+   "type": "json",
+   "src": "data/hub-data.json"
+  },
+  {
+   "id": "gd-core",
+   "type": "base64",
+   "src": "assets/pdf/gd-core.pdf"
+  },
+  {
+   "id": "fac-data",
+   "type": "gzip-base64",
+   "src": "assets/embedded/facilities-dashboard.html"
+  },
+  {
+   "id": "resp-data",
+   "type": "json",
+   "src": "data/resp-data.json"
+  },
+  {
+   "id": "cmap-data",
+   "type": "json",
+   "src": "data/cmap-data.json"
+  }
+ ],
+ "pdfs": [
+  {
+   "id": "dtd-00",
+   "src": "assets/pdf/dtd-00.pdf",
+   "light": false
+  },
+  {
+   "id": "dtd-01",
+   "src": "assets/pdf/dtd-01.pdf",
+   "light": false
+  },
+  {
+   "id": "dtd-02",
+   "src": "assets/pdf/dtd-02.pdf",
+   "light": false
+  },
+  {
+   "id": "dtd-03",
+   "src": "assets/pdf/dtd-03.pdf",
+   "light": false
+  },
+  {
+   "id": "dtd-04",
+   "src": "assets/pdf/dtd-04.pdf",
+   "light": false
+  },
+  {
+   "id": "dtd-05",
+   "src": "assets/pdf/dtd-05.pdf",
+   "light": false
+  },
+  {
+   "id": "dtd-06",
+   "src": "assets/pdf/dtd-06.pdf",
+   "light": false
+  },
+  {
+   "id": "gd-core",
+   "src": "assets/pdf/gd-core.pdf",
+   "light": true
+  },
+  {
+   "id": "gd-lbc",
+   "src": "assets/pdf/gd-lbc.pdf",
+   "light": false
+  },
+  {
+   "id": "gd-sas",
+   "src": "assets/pdf/gd-sas.pdf",
+   "light": false
+  },
+  {
+   "id": "onb-pdf-cm",
+   "src": "assets/pdf/onb-cm.pdf",
+   "light": false
+  },
+  {
+   "id": "onb-pdf-code",
+   "src": "assets/pdf/onb-code.pdf",
+   "light": false
+  },
+  {
+   "id": "onb-pdf-crm",
+   "src": "assets/pdf/onb-crm.pdf",
+   "light": false
+  },
+  {
+   "id": "onb-pdf-hub",
+   "src": "assets/pdf/onb-hub.pdf",
+   "light": false
+  },
+  {
+   "id": "onb-pdf-lsc",
+   "src": "assets/pdf/onb-lsc.pdf",
+   "light": false
+  },
+  {
+   "id": "onb-pdf-rs",
+   "src": "assets/pdf/onb-rs.pdf",
+   "light": false
+  },
+  {
+   "id": "onb-pdf-sas",
+   "src": "assets/pdf/onb-sas.pdf",
+   "light": false
+  },
+  {
+   "id": "onb-pdf-svcassoc",
+   "src": "assets/pdf/onb-svcassoc.pdf",
+   "light": false
+  },
+  {
+   "id": "onb-pdf-svcmgr",
+   "src": "assets/pdf/onb-svcmgr.pdf",
+   "light": false
+  },
+  {
+   "id": "onb-pdf-tech",
+   "src": "assets/pdf/onb-tech.pdf",
+   "light": false
+  }
+ ],
+ "js_tail": [
+  "light-pdf-fallback",
+  "live-pilot"
+ ]
+}

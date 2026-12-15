@@ -1,0 +1,222 @@
+{
+ "entries": [
+  {
+   "key": "D1",
+   "file": "D1.webp",
+   "mime": "image/webp",
+   "raw": false,
+   "before": "{\"D1\":\"data:image/webp;base64,"
+  },
+  {
+   "key": "D2",
+   "file": "D2.webp",
+   "mime": "image/webp",
+   "raw": false,
+   "before": "\",\"D2\":\"data:image/webp;base64,"
+  },
+  {
+   "key": "D3",
+   "file": "D3.webp",
+   "mime": "image/webp",
+   "raw": false,
+   "before": "\",\"D3\":\"data:image/webp;base64,"
+  },
+  {
+   "key": "D4",
+   "file": "D4.webp",
+   "mime": "image/webp",
+   "raw": false,
+   "before": "\",\"D4\":\"data:image/webp;base64,"
+  },
+  {
+   "key": "S1",
+   "file": "S1.webp",
+   "mime": "image/webp",
+   "raw": false,
+   "before": "\",\"S1\":\"data:image/webp;base64,"
+  },
+  {
+   "key": "S2",
+   "file": "S2.webp",
+   "mime": "image/webp",
+   "raw": false,
+   "before": "\",\"S2\":\"data:image/webp;base64,"
+  },
+  {
+   "key": "TEAM",
+   "file": "TEAM.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\",\"TEAM\": \"data:image/png;base64,"
+  },
+  {
+   "key": "OUTLOOK",
+   "file": "OUTLOOK.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"OUTLOOK\": \"data:image/png;base64,"
+  },
+  {
+   "key": "ONENOTE",
+   "file": "ONENOTE.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"ONENOTE\": \"data:image/png;base64,"
+  },
+  {
+   "key": "ENGAGE",
+   "file": "ENGAGE.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"ENGAGE\": \"data:image/png;base64,"
+  },
+  {
+   "key": "POWERBI",
+   "file": "POWERBI.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"POWERBI\": \"data:image/png;base64,"
+  },
+  {
+   "key": "HELPDESK",
+   "file": "HELPDESK.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"HELPDESK\": \"data:image/png;base64,"
+  },
+  {
+   "key": "CONN",
+   "file": "CONN.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"CONN\": \"data:image/png;base64,"
+  },
+  {
+   "key": "TQ",
+   "file": "TQ.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"TQ\": \"data:image/png;base64,"
+  },
+  {
+   "key": "UKG",
+   "file": "UKG.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"UKG\": \"data:image/png;base64,"
+  },
+  {
+   "key": "CONCUR",
+   "file": "CONCUR.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"CONCUR\": \"data:image/png;base64,"
+  },
+  {
+   "key": "COUPA",
+   "file": "COUPA.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"COUPA\": \"data:image/png;base64,"
+  },
+  {
+   "key": "ONESITE",
+   "file": "ONESITE.png.b64.txt",
+   "mime": "image/png",
+   "raw": true,
+   "before": "\", \"ONESITE\": \"data:image/png;base64,"
+  },
+  {
+   "key": "FUNNEL",
+   "file": "FUNNEL.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"FUNNEL\": \"data:image/png;base64,"
+  },
+  {
+   "key": "SIGHTPLAN",
+   "file": "SIGHTPLAN.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"SIGHTPLAN\": \"data:image/png;base64,"
+  },
+  {
+   "key": "COE",
+   "file": "COE.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"COE\": \"data:image/png;base64,"
+  },
+  {
+   "key": "CSC",
+   "file": "CSC.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"CSC\": \"data:image/png;base64,"
+  },
+  {
+   "key": "OPS",
+   "file": "OPS.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"OPS\": \"data:image/png;base64,"
+  },
+  {
+   "key": "SERVICE",
+   "file": "SERVICE.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"SERVICE\": \"data:image/png;base64,"
+  },
+  {
+   "key": "TOOLBOX",
+   "file": "TOOLBOX.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"TOOLBOX\": \"data:image/png;base64,"
+  },
+  {
+   "key": "code",
+   "file": "code.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"code\": \"data:image/png;base64,"
+  },
+  {
+   "key": "v1",
+   "file": "v1.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"v1\": \"data:image/png;base64,"
+  },
+  {
+   "key": "v2",
+   "file": "v2.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"v2\": \"data:image/png;base64,"
+  },
+  {
+   "key": "v3",
+   "file": "v3.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"v3\": \"data:image/png;base64,"
+  },
+  {
+   "key": "v4",
+   "file": "v4.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"v4\": \"data:image/png;base64,"
+  },
+  {
+   "key": "v5",
+   "file": "v5.png",
+   "mime": "image/png",
+   "raw": false,
+   "before": "\", \"v5\": \"data:image/png;base64,"
+  }
+ ],
+ "tail": "\"}"
+}
